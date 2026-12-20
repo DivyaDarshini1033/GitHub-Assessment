@@ -1,0 +1,236 @@
+PS C:\Users\divya\Desktop\Github> python library_management.py
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 1
+
+--- ADD BOOK ---
+Enter Book ID: B001
+Enter Book Title: Python Programming
+Enter Author Name: John Smith
+Enter Publisher: Seagull Books 
+Enter Quantity: 10
+Book added successfully!
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 1
+
+--- ADD BOOK ---
+Enter Book ID: B002
+Enter Book Title: Artificial Intelligence
+Enter Author Name: Mark Allen
+Enter Publisher: Pearson
+Enter Quantity: 5
+Book added successfully!
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 1
+
+--- ADD BOOK ---
+Enter Book ID: B003
+Enter Book Title: Artificial Intelligence
+Enter Author Name: Stuart Russell 
+Enter Publisher: Pearson
+Enter Quantity: 6
+Book added successfully!
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 2
+
+--- LIBRARY BOOK RECORDS ---
+--------------------------------------------------
+Book ID: B001
+Title: Python Programming
+Author: John Smith
+Publisher: Seagull Books
+Total Quantity: 10
+Available Quantity: 10
+--------------------------------------------------
+Book ID: B002
+Title: Artificial Intelligence
+Author: Mark Allen
+Publisher: Pearson
+Total Quantity: 5
+Available Quantity: 5
+--------------------------------------------------
+Book ID: B003
+Title: Artificial Intelligence
+Author: Stuart Russell
+Publisher: Pearson
+Total Quantity: 6
+Available Quantity: 6
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 3
+
+--- UPDATE BOOK ---
+Enter Book ID: B002
+Leave a field blank to retain its current value.
+Enter Title [Artificial Intelligence]: Data Structures and Algorithms
+Enter Author [Mark Allen]: Mark Allen
+Enter Publisher [Pearson]: Pearson
+Enter Total Quantity [5]: 5
+Book details updated successfully!
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 4
+
+--- DELETE BOOK ---
+Enter Book ID: B003
+Book deleted successfully!
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 5
+
+--- SEARCH BOOK ---
+Enter Book ID, Title or Author: B003
+No matching book found.
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 6
+
+--- ISSUE BOOK ---
+Enter Book ID: B001
+Enter Student USN: 001
+Enter Student Name: Darshini
+Book issued successfully!
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 6
+
+--- ISSUE BOOK ---
+Enter Book ID: 002
+Enter Student USN: Priya
+Enter Student Name: Priya
+Book not found.
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 7
+
+--- RETURN BOOK ---
+Enter Issue ID: Priya
+Active issue record not found.
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 8
+
+--- ISSUED BOOK RECORDS ---
+--------------------------------------------------
+Issue ID: 1
+Book ID: B001
+Student USN: 001
+Student Name: Darshini
+Issue Date: 2026-12-20
+Return Date: Not returned
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add Book
+2. View Books
+3. Update Book
+4. Delete Book
+5. Search Book
+6. Issue Book
+7. Return Book
+8. View Issued Books
+9. Exit
+Enter your choice: 9
+Exiting Library Management System.
+PS C:\Users\divya\Desktop\Github> 

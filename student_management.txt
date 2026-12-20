@@ -1,0 +1,176 @@
+PS C:\Users\divya\Desktop\Github> python student_management.py
+
+========== STUDENT MANAGEMENT SYSTEM ==========
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Exit
+Enter your choice: 1
+
+--- ADD STUDENT ---
+Enter USN: 001
+Enter Registration Number: 001
+Enter Student Name: Divya
+Enter Department: AI&ML
+Enter Semester: 7
+Enter Email: diva123@gmail.com
+Enter Phone Number: 9164382974
+Student added successfully!
+
+========== STUDENT MANAGEMENT SYSTEM ==========
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Exit
+Enter your choice: 1
+
+--- ADD STUDENT ---
+Enter USN: 002
+Enter Registration Number: 002
+Enter Student Name: Darshini
+Enter Department: AI&DS
+Enter Semester: 7
+Enter Email: darshini123@gmail.com
+Enter Phone Number: 1342456879
+Student added successfully!
+
+========== STUDENT MANAGEMENT SYSTEM ==========
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Exit
+Enter your choice: 3
+
+--- UPDATE STUDENT ---
+Enter USN of student: 002
+Leave a field blank to retain its current value.
+Enter Name [Darshini]: darshini
+Enter Department [AI&DS]: AI&DS
+Enter Semester [7]: 5
+Enter Email [darshini123@gmail.com]: darshini123@gmail.com
+Enter Phone [1342456879]: 3452647843
+Student details updated successfully!
+
+========== STUDENT MANAGEMENT SYSTEM ==========
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Exit
+Enter your choice: 2
+
+--- STUDENT RECORDS ---
+--------------------------------------------------
+USN: 001
+Registration Number: 001
+Name: Divya
+Department: AI&ML
+Semester: 7
+Email: diva123@gmail.com
+Phone: 9164382974
+--------------------------------------------------
+USN: 002
+Registration Number: 002
+Name: darshini
+Department: AI&DS
+Semester: 5
+Email: darshini123@gmail.com
+Phone: 3452647843
+
+========== STUDENT MANAGEMENT SYSTEM ==========
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Exit
+Enter your choice: 1
+
+--- ADD STUDENT ---
+Enter USN: 003
+Enter Registration Number: 003
+Enter Student Name: priya
+Enter Department: CS&D
+Enter Semester: 4
+Enter Email: priya345@gmail.com
+Enter Phone Number: 6894232535
+Student added successfully!
+
+========== STUDENT MANAGEMENT SYSTEM ==========
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Exit
+Enter your choice: 4
+
+--- DELETE STUDENT ---
+Enter USN of student: 002
+Student record deleted successfully!
+
+========== STUDENT MANAGEMENT SYSTEM ==========
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Exit
+Enter your choice: 2
+
+--- STUDENT RECORDS ---
+--------------------------------------------------
+USN: 001
+Registration Number: 001
+Name: Divya
+Department: AI&ML
+Semester: 7
+Email: diva123@gmail.com
+Phone: 9164382974
+--------------------------------------------------
+USN: 003
+Registration Number: 003
+Name: priya
+Department: CS&D
+Semester: 4
+Email: priya345@gmail.com
+Phone: 6894232535
+
+========== STUDENT MANAGEMENT SYSTEM ==========
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Exit
+Enter your choice: 5
+
+--- SEARCH STUDENT ---
+Enter USN or Registration Number: 003
+
+Student Found!
+USN: 003
+Registration Number: 003
+Name: priya
+Department: CS&D
+Semester: 4
+Email: priya345@gmail.com
+Phone: 6894232535
+
+========== STUDENT MANAGEMENT SYSTEM ==========
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Exit
+Enter your choice: 6
+Exiting Student Management System.
+PS C:\Users\divya\Desktop\Github> 
